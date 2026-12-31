@@ -1,4 +1,4 @@
-# Pixel_C
+# ChromaPixel
 
 [English 🇬🇧](/doc/en/README-EN.md) | [Русский 🇷🇺](/doc/ru/README-RU.md)
 
